@@ -1,0 +1,80 @@
+/* Toolbar Styling */
+.filter-toolbar {
+    margin: -20px auto 30px;
+    padding: 15px 30px;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.filter-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+.custom-select {
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.1);
+    background: white;
+    font-size: 0.85rem;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+}
+
+.custom-select:focus {
+    border-color: #007aff;
+    box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+}
+
+.cert-counter {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+#count-num {
+    color: #007aff;
+    font-size: 1rem;
+}
+
+/* Status Labels */
+.status-latest {
+    background: #007aff !important;
+    color: white !important;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+/* Card Improvements */
+.cert-card {
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    margin-bottom: 0 !important; /* Kita guna gap dalam grid */
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cert-card:hover {
+    background: white !important;
+    border-color: #007aff !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .filter-toolbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        margin-top: 20px;
+    }
+}

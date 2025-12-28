@@ -1,0 +1,178 @@
+.contact-page {
+    background: url('../images/bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.contact-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 120px 24px 60px;
+}
+
+.contact-hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.contact-hero p {
+    color: #6e6e73;
+    font-size: 1.1rem;
+}
+
+/* Grid System */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.ctc-card {
+    padding: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Layout khusus untuk Address Card */
+.address-card {
+    display: flex;
+    flex-direction: row; /* Susunan sebelah menyebelah untuk skrin besar */
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.address-content {
+    flex: 1;
+}
+
+.map-container {
+    flex: 1;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.map-container iframe {
+    display: block;
+}
+
+/* Penyelarasan untuk Mobile */
+@media (max-width: 850px) {
+    .address-card {
+        flex-direction: column; /* Peta jatuh bawah bila skrin kecil */
+        text-align: center;
+    }
+    
+    .address-card .ctc-icon {
+        margin: 0 auto 20px;
+    }
+}
+
+.ctc-icon {
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.ctc-icon span {
+    font-size: 28px;
+    color: #1d1d1f;
+}
+
+.ctc-card h3 {
+    font-size: 1.2rem;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.ctc-card p, .ctc-link {
+    color: #6e6e73;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.ctc-link:hover {
+    color: #007aff;
+}
+
+/* Social Links Section */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+    transition: transform 0.3s;
+}
+
+.social-item:hover {
+    transform: translateY(-5px);
+}
+
+.social-item img {
+    width: 40px;
+    height: 40px;
+    /* Black & White filter */
+    /* filter: grayscale(100%); */
+    transition: filter 0.3s;
+}
+
+.social-item:hover img {
+    filter: grayscale(0%);
+}
+
+.social-item span {
+    font-size: 0.85rem;
+     color: #1d1d1f; 
+    font-weight: 500;
+}
+
+/* Mobile View Responsiveness */
+@media (max-width: 600px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .address-card, .full-width {
+        grid-column: span 1;
+    }
+    .contact-hero h1 {
+        font-size: 2.2rem;
+    }
+    .ctc-card {
+        padding: 30px 20px;
+    }
+    .social-links {
+        gap: 20px;
+    }
+}
