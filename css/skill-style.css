@@ -24,13 +24,13 @@
     font-weight: 700;
     letter-spacing: -0.022em;
     margin-bottom: 12px;
-    background: linear-gradient(180deg, #ffffff 0%, #979797 100%);
+    background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .skill-hero p {
-    color: #fff4f4;
+    color: #000000;
     font-size: 1.2rem;
     max-width: 600px;
     margin: 0 auto;
